@@ -100,7 +100,7 @@
   const canvas = document.querySelector('.dots');
   if (canvas && canvas.getContext) {
     const N = 13908;
-    const met = Math.round(N * 0.434), out = Math.round(N * 0.336);
+    const met = Math.round(N * 0.435), out = Math.round(N * 0.336);
     const groups = [met, out, N - met - out];
     const colours = ['#2A52B0', '#A8231C', '#8A8380'];
     const NEUTRAL = '#3A3533', GAP = 10, DURATION = 2200;
@@ -192,10 +192,10 @@
     if (split) split.classList.add('is-on');
   }
 
-  // frame 3: 100 squares, Championship strikers' first season after the move (strikers leaving it, 241 moves)
+  // frame 3: 100 squares, Championship strikers' first season after the move (strikers leaving it, 242 moves)
   const waffle = document.querySelector('.waffle');
   if (waffle) {
-    const parts = [['met', 47], ['out', 33], ['low', 20]];
+    const parts = [['met', 46], ['out', 33], ['low', 21]];
     let i = 0;
     for (const [cls, n] of parts) {
       for (let j = 0; j < n; j++, i++) {
