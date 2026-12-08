@@ -95,11 +95,11 @@
     else start();
   });
 
-  // hero: 13,908 transfers, one dot each. They start as one block (every signing looks the same on the day)
-  // and sort into the three outcomes. Shares (run of 12 Nov 2026): 43.4 met / 33.6 not selected or too few minutes / the rest played and fell short.
+  // hero: 13,906 transfers, one dot each. They start as one block (every signing looks the same on the day)
+  // and sort into the three outcomes. Shares (run of 8 Dec 2026): 43.4 met / 33.6 not selected or too few minutes / the rest played and fell short.
   const canvas = document.querySelector('.dots');
   if (canvas && canvas.getContext) {
-    const N = 13908;
+    const N = 13906;
     const met = Math.round(N * 0.435), out = Math.round(N * 0.336);
     const groups = [met, out, N - met - out];
     const colours = ['#2A52B0', '#A8231C', '#8A8380'];
