@@ -314,7 +314,7 @@
         if (ok) two.textContent = 'If a Premier League club buys: ' + eur(r.price_pl) + ' · anyone else: ' + eur(r.price_other)
           + ' · players like him go to a Premier League club ' + Math.round(r.pl_chance * 100) + '% of the time';
       }
-      brief.textContent = 'Get the full read on ' + r.player + ', €200';
+      brief.textContent = 'Get the full read on ' + r.player;
       while (chart.firstChild) chart.removeChild(chart.firstChild);
       const W = Math.max(280, Math.round(chart.clientWidth || 520)), L = 88, R = W - 14;
       chart.setAttribute('viewBox', '0 0 ' + W + ' 150');

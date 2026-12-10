@@ -21,8 +21,9 @@ Site for Davide Gualano, football recruitment analysis (GitHub Pages, custom dom
   otherwise). If sending fails, the visitor's email app opens with the answers filled in.
 - **Hero numbers** (13,765 moves, 43 / 35 / 22): in the hero of `index.html`, in the two shares at the top of the
   dots block in `script.js` (0.428, 0.347), and in `images/share.png`.
-- **Prices** (€200 / €600 / from €400): hero line, the three offers, the lookup button text in `script.js`, and the
-  media line.
+- **Prices**: none on the site since 10 Dec 2026 ("Request details" in the hero and on the three offers, media
+  "quoted per job"). The prices on record (€200 / €600 / from €400; media €150 / €25) are given on request.
+- **GoatCounter** (visits): the script with `dgualano` in the `<head>` of `index.html` and `method.html`.
 - **On 15 December**, when "Which transfers work? Take three" is out: swap every `transfer-success-rates-by-league-v2`
   link (`index.html`, `method.html`) for `https://the-cutback.beehiiv.com/p/which-transfers-work-take-three`, and
   reword the "Which moves work" card in Proof and the first item on `method.html` (they say "out in December").

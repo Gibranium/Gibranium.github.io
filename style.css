@@ -174,6 +174,8 @@ section { padding: clamp(64px, 11vw, 140px) var(--gutter); }
 .offer-q { font: 800 clamp(1.5rem, 2.8vw, 2.3rem)/1.08 var(--display); font-stretch: 75%; }
 .offer-a h3 { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 14px; margin-bottom: .7rem; }
 .price { font: 700 1.05rem/1 var(--body); color: var(--red); }
+a.price { text-decoration: none; margin-left: .4em; white-space: nowrap; }
+a.price:hover { text-decoration: underline; }
 .built { font-size: 1rem; color: var(--ink-2); }
 .coverage { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(24px, 4vw, 56px); margin-top: 40px; padding: clamp(20px, 3vw, 32px); background: var(--paper-2); border-radius: 8px; }
 .coverage h3 { margin-bottom: .7rem; }
